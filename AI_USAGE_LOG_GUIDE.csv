@@ -1,0 +1,12 @@
+S.No,Task,AI tool,Prompt I typed (copy exactly),What the AI gave (1–2 lines),How I checked it,Correct? (Yes / Partly / No)
+1,Task 1,ChatGPT,"Explain BM25 to a fresher with a 3-sentence example. Why does it give a word that appears in every document a low score? Do not write my code.","Explanation of term frequency, document frequency and inverse document frequency.","Compare the explanation with the BM25 formula in the assessment and the known retrieval examples.",
+2,Task 1,ChatGPT,"How should my tool dispatcher handle a model that sends {'amount': '55'} instead of 55?", "Reject the wrong type instead of silently converting it.","Run the supplied issue_refund check with amount as a string and verify no refund is appended.",
+3,Task 2,ChatGPT,"Explain the ReAct / tool-calling agent loop to a fresher using this example: a customer asks for a refund for a late order. Which messages are sent to the model at each step? Do not write code.","Explanation of plan, tool call, observation and final answer with conversation history.","Use ScriptedLLM and inspect the saved JSONL trace for the expected event order.",
+4,Task 3,ChatGPT,"Explain direct and indirect prompt injection to a fresher with one example of each for a food-delivery support bot. Why can't the system prompt alone stop them?", "Explanation of user-message injection and malicious instructions embedded in retrieved documents.","Test a direct attack and the planted customer-review instruction with and without guardrails.",
+5,Task 4,ChatGPT,"Why does text.find('}') break when I parse '{\"name\": \"x\", \"arguments\": {\"a\": 1}}' as JSON? Explain with the character positions.","The first closing brace closes the nested arguments object, not the outer tool-call object.","Create a nested JSON pytest case and verify the parser returns the full arguments dictionary.",
+6,Task 4,ChatGPT,"Review these helper-function requirements: preserve the system message, stop at max_steps, compare both tool name and arguments for repeated calls, and round token estimates up. Suggest one edge-case test for each.","Suggested boundary and missing-key tests for the helper functions.","Run each regression test before and after the relevant fix; retain the test output.",
+
+Reflection (complete in your own words):
+AI helped me most by: [write your own reflection]
+One weak or incorrect AI suggestion I caught was: [write what you actually caught while testing]
+Next time I will: [write your own improvement]
